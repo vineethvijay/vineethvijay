@@ -1,173 +1,91 @@
 <div align="center">
-
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d2e,100:0d1117&height=220&section=header&text=Vineeth%20Vijayan&fontSize=55&fontColor=00e5a0&fontAlignY=38&desc=Senior%20DevOps%20Engineer%20%E2%80%94%20Automate%20Everything%20%F0%9F%9A%80&descSize=18&descAlignY=58&descColor=8b9eb7&animation=fadeIn)](https://github.com/vineethvijay)
-
+  <img src="assets/portrait.svg" width="300" alt="Glyph portrait of Vineeth, drawn in Matrix green on a dark field" />
+  <a href="https://vineethvijay.pages.dev/">
+    <img src="assets/header.svg" width="640" alt="Vineeth, engineer near Amsterdam — I build things" />
+  </a>
 </div>
-
----
 
 ```yaml
 # vineeth.yaml
-name:       Vineeth Vijayan
-location:   Huizen, Amsterdam 🇳🇱
-day_job:    Senior DevOps Engineer @ IKEA
-philosophy: "If you did it twice, automate it. If you automated it, monitor it."
-fun_fact:   Breaking and fixing infrastructure since 2011
+name:       Vineeth
+location:   near Amsterdam
+day_job:    Engineer @ bol.com
+studio:     Vantlo Studio
+philosophy: "Doing something twice is a glitch. I patch glitches."
+fun_fact:   It started with a floppy disk, when I was about seven
 
 currently:
-  ikea:
-    - Managing 600+ pod Kubernetes environments across all prod regions for some IKEA store applications
-    - Rebuilding observability stack with OpenTelemetry → Grafana
-    - Migrating Kafka clusters without anyone noticing (zero downtime)
-    - Alicloud cloud setup (k8s, databases) for special China region requirements
-    - Building AI agents to supercharge ServiceNow incident handling (won IKEA Hackathon 🏆)
-    - Setting up monitoring where traditional setups are absent or simply not possible
+  building:
+    - SculptaLab, SculptaRox and EngageApp, under Vantlo Studio
+    - Take a Pause, for the moment before you open a distracting app
   homelab:
-    - Running a Proxmox-powered lab on repurposed hardware with 70+ containers
-    - Building a Random Video Clips Streaming Server as a personal IPTV-style project - See "🏠 Homelab" section below
-
+    - About 80 services on old PCs. Idle ones sleep until someone visits
+    - A morning-report agent, and a video streamer for early gym days
 ```
 
----
-
 <div align="center">
-
-💼 [![LinkedIn](https://img.shields.io/badge/-vineeth--vijay-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineeth-vijay)&nbsp;
-[![Email](https://img.shields.io/badge/-vineethvijay777@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vineethvijay777@gmail.com)&nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=vineethvijay&style=flat-square&color=00e5a0&label=visitors)
-
+  <a href="https://vineethvijay.pages.dev/"><img src="https://img.shields.io/badge/-vineethvijay.pages.dev-00e5a0?style=flat-square&logo=cloudflare&logoColor=0d1117" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/vineeth-vijay"><img src="https://img.shields.io/badge/-vineeth--vijay-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vineethvijay777@gmail.com"><img src="https://img.shields.io/badge/-vineethvijay777@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=vineethvijay&style=flat-square&color=00e5a0&label=visitors" alt="Visitors" />
 </div>
 
----
+Following the white rabbit. Engineer at bol.com by day, [Vantlo Studio](https://vineethvijay.pages.dev/) on my own time.
 
-### 🎖️ Certs
+### What's loaded right now
 
-<div align="center">
+**SculptaLab** · Building · strength training built around you: today's plan, a live form coach, and a score for every muscle.
 
-![AWS SAA](https://img.shields.io/badge/AWS_Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![CKA](https://img.shields.io/badge/CKA_Certified_Kubernetes_Administrator-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![RHCE](https://img.shields.io/badge/RHCE_+_RHCSA-EE0000?style=flat-square&logo=red-hat&logoColor=white)
-![CSM](https://img.shields.io/badge/Certified_ScrumMaster-009FDA?style=flat-square&logoColor=white)
+**SculptaRox** · Building · a training companion for HYROX athletes: pacing, station splits, a race-day prediction.
 
-</div>
+**EngageApp** · Building · bookings for salons and clinics, with an app that carries the business's own name.
 
----
+**Take a Pause** · Building · a real fact about what scrolling does to my brain, then: do you STILL want to open this app? Android first, not on a store yet. Ask me for the APK.
 
-### 🧰 What I work with
+**📺 [Video Streamer](https://github.com/vineethvijay/Random-Video-Clips-Streaming-Server)** · Active · I get up early for the gym and wanted something calm on the TV. Your own clips, a never-ending channel, music playing through the cuts.
 
-**☁️ Cloud & Platforms**
+### The lab
 
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=red-hat-open-shift&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![AliCloud](https://img.shields.io/badge/AliCloud-FF6A00?style=flat-square&logo=alibaba-cloud&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+> Old laptops do not retire — they run Proxmox.
 
-**🐳 Containers & Orchestration**
+A few old PCs at home run about 80 services, plus a GPU box for AI I host myself. Running everything around the clock got hot, so idle services now sleep and wake the moment someone visits. Every morning a small agent I call Snorlax sends me a report, using models that run right here.
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white)
+I open-sourced the sleep-and-wake part as **[kube-snorlax](https://github.com/vineethvijay/kube-snorlax)**. The rest of the lab, as code, is **[prox-k8s-lab](https://github.com/vineethvijay/prox-k8s-lab)**.
 
-**⚙️ IaC & Config Management**
+### On the bench
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Puppet](https://img.shields.io/badge/Puppet-FFAE1A?style=flat-square&logo=puppet&logoColor=white)
+**Build apps**
 
-**🔄 CI/CD**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React_%2F_Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![Artifactory](https://img.shields.io/badge/Artifactory-40BE46?style=flat-square&logo=jfrog&logoColor=white)
+**Run things**
 
-**📊 Observability**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+**Work with AI**
 
-**📡 Streaming & Data**
+Cursor · Grok Bot · self-hosted models at home
 
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
+*Earlier life, in brief: AWS, GCP, Azure, Terraform, Ansible, Kafka, Grafana, and a lot more.*
 
-**🔐 Security & Secrets**
-
-![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
-![1Password](https://img.shields.io/badge/1Password-0094F5?style=flat-square&logo=1password&logoColor=white)
-
-**💻 Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apache-groovy&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<details>
-<summary><b>Show stats</b></summary>
-<br>
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=vineethvijay&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5a0&icon_color=00aaff&text_color=8b9eb7&count_private=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vineethvijay&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5a0&text_color=8b9eb7"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=vineethvijay&theme=transparent&hide_border=true&background=0d1117&stroke=1e2d3d&ring=00e5a0&fire=ff6b35&currStreakLabel=00e5a0&sideLabels=8b9eb7&dates=4a5568&currStreakNum=ffffff&sideNums=ffffff)](https://github.com/vineethvijay)
-
-</div>
-
-</details>
-
----
-
-### 🏢 Where I've been
+### The long way here
 
 ```
-IKEA              ████████████████░░░░  May 2023 → now
-Nike              ████████████░░░░░░░░  May 2021 → Apr 2023
-TenneT            ███████░░░░░░░░░░░░░  Mar 2020 → May 2021
-myTomorrows       ████░░░░░░░░░░░░░░░░  Aug 2019 → Jan 2020
-Lunatech Labs     ████░░░░░░░░░░░░░░░░  Sep 2018 → Aug 2019
-Innovatise        ████████░░░░░░░░░░░░  Mar 2017 → Aug 2018
-Qburst            ████████░░░░░░░░░░░░  Jul 2015 → Mar 2017
+bol.com           ████░░░░░░░░░░░░░░░░  2026 → present
+IKEA              ████████████░░░░░░░░  2023 → 2026
+Nike              ████████████░░░░░░░░  2021 → 2023
+TenneT            ███████░░░░░░░░░░░░░  2020 → 2021
+myTomorrows       ████░░░░░░░░░░░░░░░░  2019 → 2020
+Lunatech Labs     ████░░░░░░░░░░░░░░░░  2018 → 2019
+Innovatise        ████████░░░░░░░░░░░░  2017 → 2018
+QBurst            ████████░░░░░░░░░░░░  2015 → 2017
+Early career      ████████████░░░░░░░░  2011 → 2015
 ```
 
----
-
-### 🏠 Homelab
-
-> Old laptops do not retire - they run Proxmox.
->
-> I run a compact homelab on repurposed machines with **70+ containers** across self-hosted services. It is my playground to break things safely, test ideas fast, and keep learning.
-
-**Now building**
-
-**📺 [Random Video Clips Streaming Server](https://github.com/vineethvijay/Random-Video-Clips-Streaming-Server)**  
-A fully containerized IPTV-style stream that continuously shuffles short clips into a never-ending HLS channel, with independent background audio and a Flutter TV/Web client.
-
-Read the build story on [LinkedIn](https://www.linkedin.com/posts/vineeth-vijay_github-vineethvijayrandom-video-clips-streaming-server-activity-7432732024550969345-LfMZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAABLrTnIBAc3z7oGas5AIjNBpNyexSh_JlAE).
-
----
-
 <div align="center">
+  <sub>Azure Fundamentals · AWS Solutions Architect Associate · CKA · RHCE · RHCSA · Certified ScrumMaster</sub>
 
-*Infrastructure should be boring. Incidents should be rare. Deployments should be invisible.*
+  <p><em>Doing something twice is a glitch. I patch glitches.</em></p>
 
+  <p><a href="https://vineethvijay.pages.dev/">vineethvijay.pages.dev</a> · <a href="mailto:vineethvijay777@gmail.com">Email me</a></p>
 </div>
