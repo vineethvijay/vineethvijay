@@ -40,7 +40,7 @@ Following the white rabbit. Engineer at bol.com by day, [Vantlo Studio](https://
 
 **EngageApp** · Building · bookings for salons and clinics, with an app that carries the business's own name.
 
-**Take a Pause** · Building · a real fact about what scrolling does to my brain, then: do you STILL want to open this app? Android first, not on a store yet. Ask me for the APK.
+**Take a Pause** · Building · a real fact about what scrolling does to my brain, then: do you STILL want to open this app? Coming to the Play Store soon. Want to be a tester? [Send me a message](mailto:vineethvijay777@gmail.com?subject=Take%20a%20Pause%20tester) · [take-a-pause-site.pages.dev](https://take-a-pause-site.pages.dev/)
 
 **📺 [Video Streamer](https://github.com/vineethvijay/Random-Video-Clips-Streaming-Server)** · Active · I get up early for the gym and wanted something calm on the TV. Your own clips, a never-ending channel, music playing through the cuts.
 
