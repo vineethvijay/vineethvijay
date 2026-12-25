@@ -18,6 +18,7 @@ currently:
   building:
     - SculptaLab, SculptaRox and EngageApp, under Vantlo Studio
     - Take a Pause, for the moment before you open a distracting app
+    - Quit Things, a five-minute daily check-in for stepping away from a habit
   homelab:
     - About 80 services on old PCs. Idle ones sleep until someone visits
     - A morning-report agent, and a video streamer for early gym days
@@ -42,7 +43,25 @@ Following the white rabbit. Engineer at bol.com by day, [Vantlo Studio](https://
 
 **Take a Pause** · Building · a real fact about what scrolling does to my brain, then: do you STILL want to open this app? Coming to the Play Store soon. Want to be a tester? [Send me a message](mailto:vineethvijay777@gmail.com?subject=Take%20a%20Pause%20tester) · [take-a-pause-site.pages.dev](https://take-a-pause-site.pages.dev/)
 
+**Quit Things** · Building · offline daily five-minute check-in for stepping away from a habit. Sibling to Take a Pause. Android is built; iOS is in progress. · [quit-things-site.pages.dev](https://quit-things-site.pages.dev/)
+
 **📺 [Video Streamer](https://github.com/vineethvijay/Random-Video-Clips-Streaming-Server)** · Active · I get up early for the gym and wanted something calm on the TV. Your own clips, a never-ending channel, music playing through the cuts.
+
+### Smaller builds
+
+**Homora** · self-hosted, local-first home inventory with a 3D room view (three.js), an Android app, and an MCP endpoint on the lab.
+
+**Audiobook generator & player** · custom build on [tts-audiobook-tool](https://github.com/zeropointnine/tts-audiobook-tool), running on the homelab GPU node (`ai-node`). EPUBs and PDFs become AI-narrated audiobooks, with ambient background music mixing and ducking, plus web and Android clients.
+
+**Custom Keyboard** · privacy-first offline Android keyboard built on [HeliBoard](https://github.com/Helium314/HeliBoard), with voice input.
+
+**Coding Agents Usage Meter** · native macOS menu bar app tracking Cursor, Grok Bot, and Antigravity usage and reset countdowns.
+
+**Chess Coach** · classic chess games explained out loud, move by move.
+
+**Taal** · audio-first Dutch language learning app.
+
+**Sabai** · custom dating app.
 
 ### The lab
 
